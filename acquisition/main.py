@@ -7,12 +7,12 @@ import os
 # ============================================================
 # 1. CONFIGURACIÓN GENERAL
 # ============================================================
-SSID = "vivo V50 Lite 5G"          # Tu Red
-PASSWORD = "BlancaMovil"           # Tu Contraseña
+SSID = "NOMBRE RED WIFI"          # Tu Red
+PASSWORD = "CONTRASEÑA RED WIFI"           # Tu Contraseña
 
 # ThingSpeak
 THINGSPEAK_URL_BASE = "https://api.thingspeak.com/update"
-API_KEY = "0S4M2XTSJ8MV0652"
+API_KEY = "THINGSPEAK API KEY"
 
 # Frecuencia de medición
 TIEMPO_ENTRE_MEDICIONES = 300  # 300 segundos = 5 minutos
@@ -20,7 +20,6 @@ TIEMPO_ENTRE_MEDICIONES = 300  # 300 segundos = 5 minutos
 # Nombre del archivo para guardar datos en la Pico
 ARCHIVO_CSV = "datos_experimento.csv"
 
-# IMPORTANTE: Ale mete aquí el valor en mV del sensor de OD al aire
 # Este es el valor que usarás para el 100% de saturación.
 CALIBRACION_OD_AIRE_MV = 260  
 
