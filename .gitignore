@@ -1,23 +1,6 @@
-## Reproducible outputs — regenerate by running notebooks
 data/processed/
 *.pkl
-
-## Secrets
 .env
-
-## Python
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-## Jupyter
 .ipynb_checkpoints/
-
-## OS
-.DS_Store
-Thumbs.db
-
-## Future MLOps layer (not in this repo)
-wq.db
-mlruns/
+CLAUDE.md
